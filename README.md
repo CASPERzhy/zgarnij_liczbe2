@@ -1,0 +1,1 @@
+# zgarnij_liczbe2
