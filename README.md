@@ -33,15 +33,6 @@ Kod został zaprojektowany z myślą o łatwej rozbudowie:
 
 Wymagane środowisko: **.NET SDK** (wersja 6.0 lub nowsza).
 
-1. Otwórz terminal (Konsolę/PowerShell) w folderze głównym projektu (tam, gdzie znajduje się plik `.csproj`).
-2. Przywróć zależności i zbuduj projekt:
-   ```bash
-   dotnet build
-
-## 🛠️ Wymagania i Uruchomienie
-1. Upewnij się, że masz zainstalowane środowisko **.NET SDK**.
-2. Otwórz terminal/konsolę w folderze projektu.
-3. Uruchom grę za pomocą polecenia:
-   dotnet build,
-   A nastpęnie:
-   dotnet run
+1. Otwórz terminal (Konsolę/PowerShell) w folderze głównym projektu.
+2. Upewnij się, że masz zainstalowane środowisko **.NET SDK**.
+3. Uruchom grę za pomocą polecenia: dotnet build, a nastpęnie: dotnet run
